@@ -1,4 +1,4 @@
-FROM node:22.13.1-alpine AS build
+FROM node:26.14.0-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json .npmrc ./
 RUN npm ci --no-audit --no-fund
